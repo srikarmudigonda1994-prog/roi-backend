@@ -1,0 +1,15 @@
+{
+  "name": "roi-report-backend",
+  "version": "1.0.0",
+  "description": "Backend that generates a PDF ROI report and sends it via the WhatsApp Cloud API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
